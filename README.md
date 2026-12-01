@@ -38,7 +38,7 @@ module05_task_api/
 ## Authentication
 Use the following demo API key in the `X-API-Key` request header:
 ```text
-module05-demo-key
+Python REST API
 ```
 **Demo only:** replace the hard-coded key with an environment variable before deployment.
 
