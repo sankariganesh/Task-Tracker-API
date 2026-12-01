@@ -58,7 +58,7 @@ All `/tasks` endpoints require `X-API-Key`. Responses use JSON. Common status co
 ```bash
 curl -X POST http://127.0.0.1:8000/tasks \
   -H "Content-Type: application/json" \
-  -H "X-API-Key: module05-demo-key" \
+  -H "X-API-Key: Python REST API" \
   -d '{"title":"Finish Module 05","description":"Build and test the API"}'
 ```
 
